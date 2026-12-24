@@ -5,7 +5,7 @@
 <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <link rel="stylesheet" href="jemdoc.css" type="text/css" />
-<title>CS 499 – Introduction to Information Retrieval – Winter 2027</title>
+<title>CS 499: Introduction to Information Retrieval &ndash; Winter 2027</title>
 </head>
 <body>
 <table summary="Table for page layout." id="tlayout">
@@ -20,41 +20,76 @@
 </td>
 <td id="layout-content">
 <div id="toptitle">
-<h1>CS 499 &ndash; Introduction to Information Retrieval</h1>
-<div id="subtitle">Winter 2027, Section 001 (4 credits) at Oregon State University, Corvallis</div>
+<h1>CS 499: Introduction to Information Retrieval &ndash; Winter 2027</h1>
 </div>
-<p><b>Tuesdays and Thursdays, 4:00&ndash;5:50 p.m.</b> in <a href="https://map.oregonstate.edu/?id=2243#!m/1027614?share">Weniger Hall 201 (WNGR 201)</a> <br />
-We meet in person from Tuesday, January 5 through Thursday, March 11.</p>
-<p><b>Instructor</b>  <a href="index.html">Huazheng Wang</a>, huazheng.wang [at] oregonstate.edu</p>
-<h2>Course overview</h2>
-<p>How does a search engine decide which documents to show first? When a language model answers a question, do its sources support what it says?</p>
-<p>You will build an inverted index, implement ranking methods in Python and evaluate how well they retrieve relevant documents. We will compare keyword and neural search and trace how a search system turns retrieved passages into an answer.</p>
-<h2>Preparation and materials</h2>
-<p>You should be comfortable with Python, probability, statistics and basic machine learning. We will use Jupyter notebooks for programming assignments.</p>
-<p>No purchase is required. The recommended text is <i>Introduction to Information Retrieval</i> by Christopher D. Manning, Prabhakar Raghavan and Hinrich Schütze.</p>
-<h2>Tentative schedule</h2>
-<table style="width:100%;line-height:1.4;border:1px solid #aaa" aria-label="Winter 2027 course topics">
-<thead><tr style="background:#edf2f8;color:#224b8d;text-align:left"><th scope="col" style="padding:5px 8px">Week</th><th scope="col" style="padding:5px 8px">Dates</th><th scope="col" style="padding:5px 8px">Topics</th></tr></thead>
-<tbody>
-<tr><td>1</td><td>Jan&nbsp;5,&nbsp;7</td><td>Information needs, web crawling and text processing</td></tr>
-<tr><td>2</td><td>Jan&nbsp;12,&nbsp;14</td><td>Inverted indexes, index construction and retrieval metrics</td></tr>
-<tr><td>3</td><td>Jan&nbsp;19,&nbsp;21</td><td>Evaluating ranked lists, vector space models and probabilistic retrieval</td></tr>
-<tr><td>4</td><td>Jan&nbsp;26,&nbsp;28</td><td>Language models for retrieval, text classification and clustering</td></tr>
-<tr><td>5</td><td>Feb&nbsp;2,&nbsp;4</td><td>Learning to rank, relevance feedback and click models</td></tr>
-<tr><td>6</td><td>Feb&nbsp;9,&nbsp;11</td><td>Midterm and introduction to neural retrieval</td></tr>
-<tr><td>7</td><td>Feb&nbsp;16,&nbsp;18</td><td>Text embeddings, large language models and retrieval-augmented generation</td></tr>
-<tr><td>8</td><td>Feb&nbsp;23,&nbsp;25</td><td>Neural reranking, link analysis and visibility in ranked results and generated answers</td></tr>
-<tr><td>9</td><td>Mar&nbsp;2,&nbsp;4</td><td>Conversational search, search agents, fairness, privacy and robustness</td></tr>
-<tr><td>10</td><td>Mar&nbsp;9,&nbsp;11</td><td>Project presentations</td></tr>
-</tbody>
-</table>
-<h2>Questions for discussion</h2>
+<h2>Course Description</h2>
+<p>This course covers the foundations of modern search engines and the design of text-based information retrieval systems. Topics include text processing and indexing, query understanding, language models, learning to rank, evaluation and user models, interactive search, question answering, conversational search and neural models for information retrieval. We will also study how retrieval-augmented generation (RAG) uses retrieved documents to answer questions.</p>
+<h2>Course Information</h2>
+<h3>Lectures</h3>
+<p>Tuesdays and Thursdays, 4:00&ndash;5:50 p.m. in <a href="https://map.oregonstate.edu/?id=2243#!m/1027614?share">Weniger Hall 201 (WNGR 201)</a> <br />
+Section 001, 4 credits, in person at Oregon State University, Corvallis</p>
+<h3>Instructor</h3>
+<p><a href="https://huazhengwang.github.io/">Huazheng Wang</a> <br />
+Email: huazheng.wang [at] oregonstate.edu <br />
+Office: KEC 3097 <br />
+Office hours: To be announced</p>
+<h3>Contact</h3>
+<p>We will use Canvas for lecture slides, assignments and course announcements. Please email the instructor with questions.</p>
+<h2>Prerequisites</h2>
 <ul>
-<li><p>Why might a highly ranked page go uncited in a generated answer? We will compare search engine optimization (SEO) and generative engine optimization (GEO) by tracking where a page ranks, when it is cited and which claims it supports.</p>
+<li><p>Python programming. We will use Jupyter notebooks for programming assignments.</p>
 </li>
-<li><p>When should a search agent stop? We will compare the value of finding missing evidence with the cost of reading another result.</p>
+<li><p>Basic knowledge of probability and statistics.</p>
+</li>
+<li><p>Basic understanding of machine learning and deep learning.</p>
 </li>
 </ul>
+<h2>Schedule</h2>
+<p>The schedule and grading breakdown below are tentative.</p>
+<table id="lectures">
+<tr class="r1"><td class="c1"><b>Week</b> </td><td class="c2"> <b>Date</b> </td><td class="c3"> <b>Lecture</b> </td><td class="c4"> <b>Homework &amp; Quiz</b> </td><td class="c5"> <b>Readings</b> </td></tr>
+<tr class="r2"><td class="c1">Week&nbsp;1 </td><td class="c2"> 1/5 </td><td class="c3"> Course introduction and information retrieval basics </td><td class="c4">  </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;1 </td></tr>
+<tr class="r3"><td class="c1"></td><td class="c2"> 1/7 </td><td class="c3"> Web crawling and text processing </td><td class="c4">  </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;2, Ch.&nbsp;20 </td></tr>
+<tr class="r4"><td class="c1">Week&nbsp;2 </td><td class="c2"> 1/12 </td><td class="c3"> Inverted index and index construction </td><td class="c4">  </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;4 </td></tr>
+<tr class="r5"><td class="c1"></td><td class="c2"> 1/14 </td><td class="c3"> IR evaluation and metrics </td><td class="c4"> HW1 released </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;8 </td></tr>
+<tr class="r6"><td class="c1">Week&nbsp;3 </td><td class="c2"> 1/19 </td><td class="c3"> Modern IR evaluation </td><td class="c4">  </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;8 </td></tr>
+<tr class="r7"><td class="c1"></td><td class="c2"> 1/21 </td><td class="c3"> Vector space models and probabilistic retrieval models </td><td class="c4">  </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;6, Ch.&nbsp;11 </td></tr>
+<tr class="r8"><td class="c1">Week&nbsp;4 </td><td class="c2"> 1/26 </td><td class="c3"> Language models </td><td class="c4"> Quiz 1 </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;12 </td></tr>
+<tr class="r9"><td class="c1"></td><td class="c2"> 1/28 </td><td class="c3"> Machine learning basics, text classification and clustering </td><td class="c4"> HW1 due, HW2 released </td><td class="c5"> [MRS]&nbsp;Ch.&nbsp;13, Ch.&nbsp;14 </td></tr>
+<tr class="r10"><td class="c1">Week&nbsp;5 </td><td class="c2"> 2/2 </td><td class="c3"> Learning to rank </td><td class="c4"> Project proposal due </td><td class="c5">  </td></tr>
+<tr class="r11"><td class="c1"></td><td class="c2"> 2/4 </td><td class="c3"> Relevance feedback, implicit feedback and click models </td><td class="c4">  </td><td class="c5">  </td></tr>
+<tr class="r12"><td class="c1">Week&nbsp;6 </td><td class="c2"> 2/9 </td><td class="c3"> Midterm exam </td><td class="c4">  </td><td class="c5">  </td></tr>
+<tr class="r13"><td class="c1"></td><td class="c2"> 2/11 </td><td class="c3"> Neural networks and neural information retrieval </td><td class="c4">  </td><td class="c5">  </td></tr>
+<tr class="r14"><td class="c1">Week&nbsp;7 </td><td class="c2"> 2/16 </td><td class="c3"> Distributed representation learning for text </td><td class="c4"> HW2 due </td><td class="c5">  </td></tr>
+<tr class="r15"><td class="c1"></td><td class="c2"> 2/18 </td><td class="c3"> Large language models, RAG and citation checking </td><td class="c4"> HW3 released </td><td class="c5">  </td></tr>
+<tr class="r16"><td class="c1">Week&nbsp;8 </td><td class="c2"> 2/23 </td><td class="c3"> Neural ranking models </td><td class="c4"> Quiz 2 </td><td class="c5">  </td></tr>
+<tr class="r17"><td class="c1"></td><td class="c2"> 2/25 </td><td class="c3"> Link analysis, SEO and generative engine optimization (GEO) </td><td class="c4">  </td><td class="c5">  </td></tr>
+<tr class="r18"><td class="c1">Week&nbsp;9 </td><td class="c2"> 3/2 </td><td class="c3"> Question answering, conversational search and search agents </td><td class="c4"> HW3 due </td><td class="c5">  </td></tr>
+<tr class="r19"><td class="c1"></td><td class="c2"> 3/4 </td><td class="c3"> Fairness, privacy and robustness in IR </td><td class="c4">  </td><td class="c5">  </td></tr>
+<tr class="r20"><td class="c1">Week&nbsp;10 </td><td class="c2"> 3/9 </td><td class="c3"> Project presentations </td><td class="c4">  </td><td class="c5">  </td></tr>
+<tr class="r21"><td class="c1"></td><td class="c2"> 3/11 </td><td class="c3"> Project presentations </td><td class="c4"> Project report due </td><td class="c5"> 
+</td></tr></table>
+<h2>Grading</h2>
+<ul>
+<li><p>Homework (3 assignments at 15% each) &ndash; 45%</p>
+</li>
+<li><p>Quizzes (2 at 5% each) &ndash; 10%</p>
+</li>
+<li><p>Midterm exam &ndash; 25%</p>
+</li>
+<li><p>Final project &ndash; 20%</p>
+</li>
+<li><p>Total &ndash; 100%</p>
+</li>
+</ul>
+<h2>Resources</h2>
+<p>[MRS] Christopher D. Manning, Prabhakar Raghavan and Hinrich Schütze. <i>Introduction to Information Retrieval</i>. Cambridge University Press, 2008.</p>
+<p>No purchase is required for this course.</p>
+<div id="footer">
+<div id="footer-text">
+Page generated 2026-12-23 16:40:08 PST, by <a href="http://jemdoc.jaboc.net/">jemdoc</a>.
+</div>
+</div>
 </td>
 </tr>
 </table>
